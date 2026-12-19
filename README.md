@@ -9,21 +9,9 @@ I'm currently learning , building projects and exploring world of open source .
 - Building projects to put my learning into practice.
 - Exploring open-source projects and understanding how real-world software works and evolves..
 
-### Tech I'm familiar with
-
-- **Languages:** C++, JavaScript
-- **Web:** HTML, CSS
-- **Tools:** Git, GitHub, VS Code
-  
-### Featured Projects
-
-- [Algomaze](https://github.com/AtharvGupta7806/algomaze) — Interactive pathfinding algorithm visualizer.
-- [Solar Feasibility Calculator](https://github.com/AtharvGupta7806/Solar-Feasibility-Calculator) — Solar energy feasibility estimation project.
-
 ### Connect with me
 
-- GitHub: [@AtharvGupta7806](https://github.com/AtharvGupta7806)
-
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gatharv63@gmail.com)
 
 <!--
 **AtharvGupta7806/AtharvGupta7806** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
