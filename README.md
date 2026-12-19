@@ -2,7 +2,7 @@
 
 I'm a Computer Science undergraduate at Dayananda Sagar College of Engineering, Bengaluru.
 
-I'm currently trying to learn , build projects and explore world of open source .
+I'm currently learning , building projects and exploring world of open source .
 
 ### What I'm working on
 - Strengthening my problem-solving skills with C++ and DSA.
@@ -13,8 +13,8 @@ I'm currently trying to learn , build projects and explore world of open source 
 
 - **Languages:** C++, JavaScript
 - **Web:** HTML, CSS
-- **Tools:** Git, GitHub, VS Code, Vercel
-
+- **Tools:** Git, GitHub, VS Code
+  
 ### Featured Projects
 
 - [Algomaze](https://github.com/AtharvGupta7806/algomaze) — Interactive pathfinding algorithm visualizer.
@@ -23,9 +23,7 @@ I'm currently trying to learn , build projects and explore world of open source 
 ### Connect with me
 
 - GitHub: [@AtharvGupta7806](https://github.com/AtharvGupta7806)
-- LinkedIn: [Atharv Gupta](https://www.linkedin.com/in/atharv-gupta-3a4873410/)
 
-So,Let's get started !!
 
 <!--
 **AtharvGupta7806/AtharvGupta7806** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
