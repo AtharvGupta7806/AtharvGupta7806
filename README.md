@@ -2,15 +2,19 @@
 
 Computer Science undergraduate.
 
-### What I'm working on
+## What I'm working on
 - Strengthening my problem-solving skills with C++ and DSA.
 - Building projects to put my learning into practice.
-- Exploring open-source projects and understanding how real-world software works and evolves..
+- Exploring open-source projects and understanding how real-world software works and evolves.
 
-### Connect with me
+## Tech Stack
 
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gatharv63@gmail.com)
+<img src="https://skillicons.dev/icons?i=c,cpp" alt="Tech stack" />
 
+## Connect with me
+
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-ID)
 <!--
 **AtharvGupta7806/AtharvGupta7806** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
