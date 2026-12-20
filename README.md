@@ -1,8 +1,6 @@
 # Hey, I'm Atharv Gupta
 
-I'm a Computer Science undergraduate at Dayananda Sagar College of Engineering, Bengaluru.
-
-I'm currently learning , building projects and exploring world of open source .
+-Computer Science undergraduate.
 
 ### What I'm working on
 - Strengthening my problem-solving skills with C++ and DSA.
