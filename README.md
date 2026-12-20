@@ -1,6 +1,6 @@
 # Hey, I'm Atharv Gupta
 
--Computer Science undergraduate.
+Computer Science undergraduate.
 
 ### What I'm working on
 - Strengthening my problem-solving skills with C++ and DSA.
